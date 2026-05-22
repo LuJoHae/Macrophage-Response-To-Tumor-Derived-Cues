@@ -93,7 +93,7 @@ summary(dea)
 
 gssizes = geneSetSizes(res)
 plot(sqrt(gssizes), sqrt(fit.eb$sigma), xlab = "Sqrt(gene sets sizes)",
-          ylab = "Sqrt(standard deviation)", las = 1, pch = ".", cex = 4)
+     ylab = "Sqrt(standard deviation)", las = 1, pch = "", cex = 4)
 lines(lowess(sqrt(gssizes), sqrt(fit.eb$sigma)), col = "red", lwd = 2)
 
 fit.eb.trend = eBayes(fit, robust = TRUE, trend = gssizes)
@@ -245,7 +245,7 @@ summary(dea)
 
 gssizes = geneSetSizes(res)
 plot(sqrt(gssizes), sqrt(fit.eb$sigma), xlab = "Sqrt(gene sets sizes)",
-          ylab = "Sqrt(standard deviation)", las = 1, pch = ".", cex = 4)
+     ylab = "Sqrt(standard deviation)", las = 1, pch = "", cex = 4)
 lines(lowess(sqrt(gssizes), sqrt(fit.eb$sigma)), col = "red", lwd = 2)
 
 fit.eb.trend = eBayes(fit, robust = TRUE, trend = gssizes)

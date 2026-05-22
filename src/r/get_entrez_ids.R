@@ -28,7 +28,7 @@ bed = read.delim(opt$input, header = F, sep = "\t")
 bed = bed %>%
     filter(str_detect(V4, "NM_")) # NM_ ids correspond to mRNAs
 
-refseq_ids = sapply(strsplit(bed$V4, ".", fixed = T), "[[", 1)
+refseq_ids = sapply(strsplit(bed$V4, "", fixed = T), "[[", 1)
 bed$V4 = refseq_ids
 
 # Annotations

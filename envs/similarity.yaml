@@ -1,0 +1,41 @@
+name: similarity
+channels:
+  - conda-forge
+  - bioconda
+  - nodefaults
+dependencies:
+  - python=3.11
+  - anndata >=0.11.4
+  - scanpy >=1.11.1
+  - scipy >=1.15.2
+  - jupyter >=1.1.1
+  - igraph >=0.11.8
+  - leidenalg >=0.10.2
+  - geoparse >=2.0.4
+  - tables >=3.10.2
+  - pydeseq2 >=0.5.0
+  - contrastive >=1.2.0
+  - scikit-misc >=0.5.1
+  - scikits-bootstrap >=1.1.0
+  - singlecellexperiment >=0.5.9
+  - celldex >=0.3.0
+  - singler >=0.4.1
+  - mattress >=0.3.1
+  - pyro-ppl >=1.9.1
+  - openpyxl >=3.1.5
+  - xlrd >=2.0.2
+  - selenium >=4.33.0
+  - webdriver-manager >=4.0.2
+  - pyxlsb >=1.0.10
+  - python-magic >=0.4.27
+  - torchvision >=0.22.1
+  - numpy =1.26
+  - pandas =2.3.0
+  - mygene >=3.2.2
+  - pot >=0.9.5
+  - cython >=3.1.2
+  - sparse >=0.17.0
+  - dask >=2025.7.0
+  - pytest >=8.4.1
+  - pygraphviz >=1.14
+  - netgraph >=4.13.2
